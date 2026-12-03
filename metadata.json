@@ -1,0 +1,6 @@
+{
+  "name": "Madar Studio — مدار ستوديو",
+  "description": "منصة وبرنامج مونتاج فيديو احترافي مدعوم بالذكاء الاصطناعي، مع مكتبة أفشات ومؤثرات بصرية وصوتية، تصدير 4K سريع، ومزامنة سحابية مشفرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
