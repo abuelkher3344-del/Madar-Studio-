@@ -8,12 +8,18 @@ import type {
   TransitionType,
 } from '../types/editor';
 
+import heroSuiteImg from '../assets/images/hero_editing_suite_1796311312162.jpg';
+import desertCinemaImg from '../assets/images/clip_desert_cinema_1796311313194.jpg';
+import cityNightImg from '../assets/images/clip_city_night_1796311316300.jpg';
+import artisanCoffeeImg from '../assets/images/clip_artisan_coffee_1796311313979.jpg';
+import studioPodcastImg from '../assets/images/clip_studio_podcast_1796311318627.jpg';
+
 export const STUDIO_ASSETS = {
-  heroSuite: '/src/assets/images/hero_editing_suite_1796311312162.jpg',
-  desertCinema: '/src/assets/images/clip_desert_cinema_1796311313194.jpg',
-  cityNight: '/src/assets/images/clip_city_night_1796311316300.jpg',
-  artisanCoffee: '/src/assets/images/clip_artisan_coffee_1796311313979.jpg',
-  studioPodcast: '/src/assets/images/clip_studio_podcast_1796311318627.jpg',
+  heroSuite: heroSuiteImg,
+  desertCinema: desertCinemaImg,
+  cityNight: cityNightImg,
+  artisanCoffee: artisanCoffeeImg,
+  studioPodcast: studioPodcastImg,
 };
 
 export interface MediaAssetItem {
