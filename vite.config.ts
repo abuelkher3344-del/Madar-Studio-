@@ -7,6 +7,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/Madar-Studio-/',
     plugins: [
       react(),
       tailwindcss(),
@@ -14,7 +15,7 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
-          id: '/',
+          id: '/Madar-Studio-/',
           name: 'Madar Studio — مدار ستوديو',
           short_name: 'مدار ستوديو',
           description: 'برنامج مونتاج فيديو احترافي بالذكاء الاصطناعي وتصدير 4K ومزامنة سحابية مشفرة للكمبيوتر والموبايل.',
@@ -22,26 +23,26 @@ export default defineConfig(() => {
           background_color: '#0B0D11',
           display: 'standalone',
           orientation: 'any',
-          start_url: '/',
-          scope: '/',
+          start_url: '/Madar-Studio-/',
+          scope: '/Madar-Studio-/',
           lang: 'ar',
           dir: 'rtl',
           categories: ['video', 'photo', 'productivity', 'utilities'],
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '/Madar-Studio-/pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '/Madar-Studio-/pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: '/Madar-Studio-/pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
@@ -91,9 +92,6 @@ export default defineConfig(() => {
           suppressWarnings: true,
         },
       }),
-      // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
-      // in production builds. Do not remove.
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
