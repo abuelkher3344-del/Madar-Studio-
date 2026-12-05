@@ -1,39 +1,156 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>سياسة الخصوصية - مدار ستوديو</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B0D11" />
+    <title>سياسة الخصوصية | Privacy Policy — مدار ستوديو (Madar Studio)</title>
+    <link rel="icon" type="image/png" sizes="192x192" href="./pwa-192x192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <style>
-        body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.8; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #222; background: #f9f9f9; }
-        .container { background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
-        h1 { color: #111; border-bottom: 2px solid #f0b90b; padding-bottom: 10px; }
-        h2 { color: #333; margin-top: 25px; }
+      :root {
+        --bg: #0b0d11;
+        --card: #141821;
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+        --border: #262c3a;
+        --gold: #f59e0b;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, sans-serif;
+        line-height: 1.85;
+      }
+      .hero {
+        background: linear-gradient(135deg, #11141c 0%, #1e1b4b 55%, #0f172a 100%);
+        border-bottom: 1px solid var(--border);
+        padding: 40px 20px;
+        text-align: center;
+      }
+      .hero img {
+        width: 72px;
+        height: 72px;
+        border-radius: 18px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+        margin-bottom: 12px;
+      }
+      .hero h1 { margin: 0 0 6px; font-size: 1.8rem; color: #fff; }
+      .hero p { margin: 0; color: #fde68a; font-size: 0.92rem; font-weight: 600; }
+      .container { max-width: 860px; margin: 24px auto 48px; padding: 0 16px; }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 28px 26px;
+        margin-bottom: 24px;
+      }
+      h2 {
+        color: var(--gold);
+        font-size: 1.25rem;
+        margin-top: 22px;
+        margin-bottom: 8px;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 6px;
+      }
+      h2:first-of-type { margin-top: 0; }
+      p, li { color: var(--muted); font-size: 0.96rem; }
+      ul { padding-inline-start: 22px; }
+      .en { direction: ltr; text-align: left; font-family: 'Plus Jakarta Sans', sans-serif; }
+      a { color: #38bdf8; }
+      .nav { display: flex; justify-content: center; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+      .pill {
+        padding: 8px 18px;
+        border-radius: 999px;
+        background: rgba(245, 158, 11, 0.14);
+        border: 1px solid rgba(245, 158, 11, 0.35);
+        color: #fde68a;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.88rem;
+      }
     </style>
-</head>
-<body>
-    <div class="container">
-        <h1>سياسة الخصوصية لتطبيق مدار ستوديو (Madar Studio)</h1>
-        <p><strong>تاريخ التحديث:</strong> ديسمبر 2026</p>
-        <p>نحن في <strong>مدار ستوديو</strong> نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. توضح هذه السياسة كيفية التعامل مع البيانات عند استخدامك لتطبيقنا وموقعنا الإلكتروني.</p>
+  </head>
+  <body>
+    <header class="hero">
+      <img src="./pwa-192x192.png" alt="Madar Studio" />
+      <h1>سياسة الخصوصية — Privacy Policy</h1>
+      <p>مدار ستوديو (Madar Studio) · io.github.abuelkher3344_del.madarstudio</p>
+    </header>
 
-        <h2>1. المعلومات التي نجمعها</h2>
-        <p>يعمل تطبيق مدار ستوديو كأداة لتحرير ومونتاج الفيديو. نحن لا نجمع أو نبيع أي بيانات شخصية حساسة للمستخدمين. الملفات الوسائطية (الصور، الفيديوهات، الصوتيات) التي تقوم باستيرادها للتعديل تتم معالجتها لتقديم خدمات المونتاج للمستخدم فقط.</p>
+    <main class="container">
+      <div class="nav">
+        <a class="pill" href="#ar">العربية (Arabic)</a>
+        <a class="pill" href="#en">English</a>
+        <a class="pill" href="./">العودة للاستوديو</a>
+      </div>
 
-        <h2>2. أمان البيانات والتشفير</h2>
-        <p>نستخدم معايير تشفير حديثة (مثل تشفير AES-256) لحماية بيانات المشاريع وضمان خصوصية المستخدم أثناء المزامنة أو الحفظ.</p>
+      <section id="ar" class="card">
+        <h2>1. التزامنا بخصوصية صناع المحتوى</h2>
+        <p>
+          يحترم تطبيق <strong>مدار ستوديو (Madar Studio)</strong> خصوصية المستخدمين بالكامل. صُمم
+          التطبيق كأداة مونتاج وتحرير فيديو تعمل بشكل محلي وآمن دون بيع أي بيانات شخصية أو استخدام
+          إعلانات متتبّعة.
+        </p>
 
-        <h2>3. خدمات الطرف الثالث</h2>
-        <p>قد يستخدم التطبيق خدمات قياسية من Google Play لتحسين الأداء والاستقرار وتحليل الأعطال التقنية بشكل مجهول الهوية دون ربطها بهويتك الشخصية.</p>
+        <h2>2. معالجة الملفات الوسائطية</h2>
+        <ul>
+          <li>
+            جميع مقاطع الفيديو والصور والملفات الصوتية التي يستوردها المستخدم تُعالج محلياً داخل جهاز
+            المستخدم لتنفيذ عمليات القص والتحرير والتصدير فقط.
+          </li>
+          <li>لا نقوم برفع أو مشاركة ملفاتك الشخصية مع أي أطراف خارجية أو شبكات إعلانية.</li>
+        </ul>
 
-        <h2>4. خصوصية الأطفال</h2>
-        <p>تطبيق مدار ستوديو مخصص للاستخدام العام ولا يستهدف الأطفال دون سن 13 عاماً، ولا نجمع أي بيانات منهم عن قصد.</p>
+        <h2>3. أمان البيانات والتخزين المحلي</h2>
+        <p>
+          تُحفظ إعدادات الاستوديو والمشاريع محلياً داخل ذاكرة المتصفح/الجهاز مع دعم معايير التشفير
+          الحديثة (AES-256) لحماية بيانات المشاريع، ويمكن للمستخدم مسح بياناته بالكامل في أي وقت.
+        </p>
 
-        <h2>5. التعديلات على سياسة الخصوصية</h2>
-        <p>قد نقوم بتحديث سياسة الخصوصية من وقت لآخر. سيتم نشر أي تغييرات في هذه الصفحة فور اعتمادها.</p>
+        <h2>4. الإعلانات والتواصل</h2>
+        <p>
+          التطبيق خالٍ تماماً من الإعلانات ومكتبات التتبع. لأي استفسار يتعلق بالخصوصية يرجى التواصل
+          عبر البريد الإلكتروني: <a href="mailto:abuelkher3344@gmail.com">abuelkher3344@gmail.com</a>
+        </p>
+      </section>
 
-        <h2>6. تواصل معنا</h2>
-        <p>إذا كانت لديك أي استفسارات حول سياسة الخصوصية، يمكنك التواصل معنا عبر البريد الإلكتروني الخاص بالمطور المسجل في صفحة التطبيق على متجر Google Play.</p>
-    </div>
-</body>
+      <section id="en" class="card en">
+        <h2>1. Creator Privacy Commitment</h2>
+        <p>
+          <strong>Madar Studio</strong> is built as a privacy-first video editing studio. We do not
+          require mandatory account sign-up, display third-party ads, or sell user data.
+        </p>
+
+        <h2>2. Media &amp; Project Processing</h2>
+        <ul>
+          <li>
+            Video clips, images, and audio files imported by the user are processed locally on the
+            device solely to perform editing, preview, and export operations.
+          </li>
+          <li>Your personal media is never shared with advertisers or unauthorized third parties.</li>
+        </ul>
+
+        <h2>3. Local Storage &amp; Security</h2>
+        <p>
+          Workspace preferences and saved projects stay under your control in local device storage
+          with modern encryption standards (AES-256). You can clear all local data anytime from
+          browser/app settings.
+        </p>
+
+        <h2>4. Contact Us</h2>
+        <p>
+          For privacy questions, contact us at:
+          <a href="mailto:abuelkher3344@gmail.com">abuelkher3344@gmail.com</a>
+        </p>
+      </section>
+    </main>
+  </body>
 </html>
