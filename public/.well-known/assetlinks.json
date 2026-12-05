@@ -1,10 +1,12 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.abuelkher3344_del.twa",
-    "sha256_cert_fingerprints": [
-      "7A:A9:10:20:A5:A0:9D:45:25:C1:56:9F:36:38:3C:D1:AC:65:B0:A7:E4:81:93:E8:24:C3:3A:A7:A8:FE:3F:A4"
-    ]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.abuelkher3344_del.madarstudio",
+      "sha256_cert_fingerprints": [
+        "1A:48:02:12:83:15:4E:0D:26:A7:51:FC:C4:0A:01:3D:F2:2B:41:EB:E0:F2:BD:FD:38:64:A1:6E:21:A2:9C:66"
+      ]
+    }
   }
-}]
+]
